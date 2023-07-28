@@ -5,6 +5,22 @@
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
 - [Wireframe](https://github.com/team-11-challenge/back-end/wiki/Wireframe)
 ## 📊 Agile Process
+<details>
+<summary>📑 Meeting Log</summary>
+<div markdown="1">       
+
+😎숨겨진 내용😎
+
+</div>
+</details>
+<details>
+<summary>🗨️ Discussion</summary>
+<div markdown="1">       
+
+😎숨겨진 내용😎
+
+</div>
+</details>
 
 ## ⚡트러블슈팅
 
