@@ -24,5 +24,5 @@
 
 ## 📌그라운드 룰
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
-- [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule)
+- [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
 - [Code Convention](https://github.com/team-11-challenge/back-end/wiki/Code-Convention) 
