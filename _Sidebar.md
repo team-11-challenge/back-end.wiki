@@ -1,6 +1,6 @@
-# [Home](https://github.com/team-11-challenge/back-end/wiki)
+# 🏠[Home](https://github.com/team-11-challenge/back-end/wiki)
 
-##  📢 About
+## 👀 About
 - [Planning](https://github.com/team-11-challenge/back-end/wiki/Planning)
 - [ERD](https://github.com/team-11-challenge/back-end/wiki/ERD)
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
