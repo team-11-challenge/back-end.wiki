@@ -6,7 +6,7 @@
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
 - [Wireframe](https://github.com/team-11-challenge/back-end/wiki/Wireframe)
 
-## 📊 Agile Process
+## 👩🏻‍💻 Agile Process
 <details>
 <summary>📑 Meeting Log</summary>
 <div markdown="1">       
