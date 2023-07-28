@@ -9,7 +9,6 @@
 <summary>📑 Meeting Log</summary>
 <div markdown="1">       
 
-😎숨겨진 내용😎
 
 </div>
 </details>
@@ -17,7 +16,6 @@
 <summary>🗨️ Discussion</summary>
 <div markdown="1">       
 
-😎숨겨진 내용😎
 
 </div>
 </details>
