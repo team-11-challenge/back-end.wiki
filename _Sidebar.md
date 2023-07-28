@@ -1,9 +1,11 @@
-# [HOME](https://github.com/team-11-challenge/back-end/wiki)
-##  📢 프로젝트 소개
+# [Home](https://github.com/team-11-challenge/back-end/wiki)
+
+##  📢 About
 - [Planning](https://github.com/team-11-challenge/back-end/wiki/Planning)
 - [ERD](https://github.com/team-11-challenge/back-end/wiki/ERD)
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
 - [Wireframe](https://github.com/team-11-challenge/back-end/wiki/Wireframe)
+
 ## 📊 Agile Process
 <details>
 <summary>📑 Meeting Log</summary>
@@ -20,9 +22,9 @@
 </div>
 </details>
 
-## ⚡트러블슈팅
+## 🎯 Trouble Shooting
 
-## 📌그라운드 룰
+## 🤙🏻 Groung Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
 - [Code Convention](https://github.com/team-11-challenge/back-end/wiki/Code-Convention) 
