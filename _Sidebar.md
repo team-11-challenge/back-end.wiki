@@ -10,7 +10,7 @@
 <details>
 <summary>📑 Meeting Log</summary>
 <div markdown="1">       
-
+[2023.07.29.](https://github.com/team-11-challenge/back-end/wiki/2023.07.29.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </div>
 </details>
