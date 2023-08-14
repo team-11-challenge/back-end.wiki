@@ -31,6 +31,8 @@
 
 ## 🎯 Trouble Shooting
 
+## 🕵🏻‍♀️ Search
+
 ## 🤙🏻 Groung Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
