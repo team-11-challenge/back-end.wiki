@@ -13,7 +13,7 @@
 <ul>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.07.29.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.07.29.</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.07.31.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.07.31.(스크럼)</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.03.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.08.03.</li>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.03.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.03.(스크럼)</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.07.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.08.07.</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.10.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.08.10.</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.12.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.08.12.</li>
