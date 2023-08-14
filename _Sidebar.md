@@ -32,6 +32,7 @@
 ## 🎯 Trouble Shooting
 
 ## 🕵🏻‍♀️ Search
+- [Qureydsl](https://github.com/team-11-challenge/back-end/wiki/querydsl)
 
 ## 🤙🏻 Groung Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
