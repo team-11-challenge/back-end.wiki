@@ -32,8 +32,10 @@
 ## 🎯 Trouble Shooting
 
 ## 🕵🏻‍♀️ Search
+- [공통 API Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+- [대규모 트래픽 처리방법](https://github.com/team-11-challenge/back-end/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8A%B8%EB%9E%98%ED%94%BD-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EB%B2%95)
 - [Qureydsl](https://github.com/team-11-challenge/back-end/wiki/querydsl)
-- [공통 Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+
 ## 🤙🏻 Groung Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
