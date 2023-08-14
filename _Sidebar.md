@@ -33,7 +33,7 @@
 
 ## 🕵🏻‍♀️ Search
 - [Qureydsl](https://github.com/team-11-challenge/back-end/wiki/querydsl)
-
+- [공통 Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
 ## 🤙🏻 Groung Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
