@@ -1,7 +1,7 @@
 ### 현 프로젝트에서 logging의 최적화는 다음과 같이 진행했습니다.
   - logback 라이브러리 이용: Spring-boot에 기본 설정 되어있고, 성능이 준수함.
   - 요구사항에 따른 level 제어: 개발과 배포 단계에서 다른 level 을 제어함, 또한 알림의 영역에서는 개발 단계에서도 error레벨만 필요하다고 판단. 
-    - 개발(dev) 과정: info-level
+    - 개발(dev) 과정: info-level 이상
     - 완전 배포 이후: error-level
     - slack 통한 실시간 알림: error-level
   - 서버에 파일 저장: 적절한 파일 분리와 저장 기간의 설정.
