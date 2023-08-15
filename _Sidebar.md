@@ -32,6 +32,7 @@
 ## 🎯 Trouble Shooting
 
 ## 📔 Tech
+- [Logging의 최적화](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ## 🕵🏻‍♀️ Search
 - [공통 API Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
