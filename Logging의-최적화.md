@@ -1,12 +1,12 @@
 ### 현 프로젝트에서 logging의 최적화는 다음과 같이 진행했습니다.
   - logback 라이브러리 이용: Spring-boot에 기본 설정 되어있고, 성능이 준수함.
-  - 요구사항에 따른 level 제어: 개발과 배포 단계에서 다른 level 을 제어함, 또한 알림의 영역에서는 개발 단계에서도 error레벨만 필요하다고 판단. 
+  - 요구사항에 따른 level 제어: 개발과 배포 단계에서 다른 level 을 제어함, 또한 알림의 영역에서는 error레벨만 필요하다고 판단. 
     - 개발(dev) 과정: info-level 이상
-    - 완전 배포 이후: error-level
     - slack 통한 실시간 알림: error-level
+    - 완전 배포 이후: error-level
   - 서버에 파일 저장: 적절한 파일 분리와 저장 기간의 설정.
     - 개발 단계에서는 error-log파일과 전체 log파일을 나누어 저장함.  
-    - 최종 10GB까지 저장
+    - 최종 1GB까지 저장
     - 10MB마다 파일을 나눠서 저장
     - 저장 기간: 7일
 
@@ -54,7 +54,7 @@
             <fileNamePattern>${LOG_PATH}/${LOG_FILE_NAME}.%d{yyyy-MM-dd}_%i.log</fileNamePattern>
             <maxFileSize>10MB</maxFileSize>
             <maxHistory>7</maxHistory>
-            <totalSizeCap>10GB</totalSizeCap>
+            <totalSizeCap>1GB</totalSizeCap>
         </rollingPolicy>
     </appender>
 
@@ -74,7 +74,7 @@
             <fileNamePattern>${LOG_PATH}/${ERR_LOG_FILE_NAME}.%d{yyyy-MM-dd}_%i.log</fileNamePattern>
             <maxFileSize>10MB</maxFileSize>
             <maxHistory>7</maxHistory>
-            <totalSizeCap>10GB</totalSizeCap>
+            <totalSizeCap>1GB</totalSizeCap>
         </rollingPolicy>
     </appender>
 
@@ -113,6 +113,61 @@
 </configuration>
 ```
 
-      
+### logback-spring.xml (배포 환경)
 
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration scan="true" scanPeriod="60 seconds">
     
+    <!--파일 경로, 이름-->
+    <property name="LOG_PATH" value="./logs"/>
+    <property name="LOG_FILE_NAME" value="log"/>
+    <property name="ERR_LOG_FILE_NAME" value="error_log"/>
+    <!--파일 저장시 로그 형태-->
+    <property name="FILE_LOG_PATTERN" value="%-5level %d{yyyy-MM-dd HH:mm:ss.SSS} ${PID:- } --- [%t] - %msg%n"/>
+
+    <!--모든 로그에 대한 파일 저장 설정-->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_PATH}/${LOG_FILE_NAME}.log</file>
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <pattern>${FILE_LOG_PATTERN}</pattern>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/${LOG_FILE_NAME}.%d{yyyy-MM-dd}_%i.log</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+        </rollingPolicy>
+    </appender>
+
+    <!--에러 로그에 대한 파일 저장 설정-->
+    <appender name="ERROR_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!--에러 레벨의 로그만 처리하도록 filter 설정-->
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+            <level>error</level>
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>DENY</onMismatch>
+        </filter>
+        <file>${LOG_PATH}/${ERR_LOG_FILE_NAME}.log</file>
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <pattern>${FILE_LOG_PATTERN}</pattern>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/${ERR_LOG_FILE_NAME}.%d{yyyy-MM-dd}_%i.log</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+        </rollingPolicy>
+    </appender>
+
+
+    <!--에러 레벨 이상 제어-->
+    <root level="ERROR">
+        <appender-ref ref="FILE"/>
+        <appender-ref ref="ERROR_FILE"/>
+    </root>
+
+</configuration>
+
+
+```
