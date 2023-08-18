@@ -84,32 +84,34 @@
         - 64612 개의 표본 중 196개의 오류 발생(0.3%)
         - 응답에 실패한 Thread가 계속 재요청을 보냈기 때문에 window 설정 thread를 초과하여 오류 발생.
         - 전체 통계표
+
+          <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/ea962541-ba1f-46ca-9617-eb349b0f683c"> 
                             
       - 시간별 응답시간 통계
         - 모든 응답시간이 1초 이내로 형성되었음.
-        - Thread 변화에 따라 안정적인 응답시간을 보임.
         - 시간별 응답시간 그래프
                     
-                   
+           <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/c5ca79b5-7f22-4b50-842b-ed382ae93764"> 
                     
       - TPS(Transactions Per Second) 통계
         - TPS 수치가 일정하게 유지되지 않고, 처리되지 않은 Thread들이 발생하였음.
         - 테스트 종료 시점에는 계속 생성된 실패 Thread들로 인하여 오류가 발생
         - TPS 그래프
-                    
+          
+          <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/5d41db0c-c129-49eb-88e1-2479830028f3">            
                  
                     
     - 스파이크 테스트 결과
       - 오류 발생 없이 모든 표본(1000개)이 테스트를 통과함.
       - 전체 통계표
-                
-
-                
+        
+        <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/002c8336-b460-421a-a788-514bf5d085ac">
+          
       - 응답 시간이 전체적으로 증가하였음. 하지만 수용 가능한 수준으로 판단(3초 이내)
       - 응답시간 그래프
-                
-         
-                
+        
+         <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/a71a9db4-7918-47f3-b3d9-5d9a45ce6f43">
+   
    - 종합 개선 필요 사항
      - 응답 시간이 양호하지만, 요청 실패를 줄이거나 요청을 분산하여 생성 Thread 개수를 관리할 필요가 있음
      - 먼저 쿼리 성능 또는 장바구니 신청 로직 상의 개선이 필요함.
