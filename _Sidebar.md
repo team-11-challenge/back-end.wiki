@@ -34,6 +34,17 @@
 ## 📔 Tech
 - [Logging의 최적화](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
 
+## :pencil: Test
+
+<details>
+<summary>부하테스트</summary>
+<div markdown="1">
+<ul>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.07.29.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 부하테스트 level1</li>
+</ul>
+</div>
+</details>
+
 ## 🕵🏻‍♀️ Search
 - [공통 API Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
 - [대규모 트래픽 처리방법](https://github.com/team-11-challenge/back-end/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8A%B8%EB%9E%98%ED%94%BD-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EB%B2%95)
