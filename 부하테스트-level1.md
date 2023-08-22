@@ -122,20 +122,35 @@
 ## 시간표 조회
   - 기능의 사용 특성: 시간표 조회는 수강신청만큼 큰 트래픽이 발생하지 않는다고 판단
   - 로컬 환경: M1칩(8코어, 8GB)
-  - 스파이크 테스트
-    - 스레드 수: 1000
-    - 반복: 20
-      → OS 상에서 최대 스레드 생성 수가 정해져 있으므로 스레드수를 줄이고 반복시켜줌
-      → 로드밸런싱이 필요한 이유
+  - 사용 특성을 고려한 테스트 방식
+    - 표본: 20000명의 학생 데이터 생성
+    - 부하테스트
+      - 각 단계 별 50명 증가, 총 4단계로 나누어 부하 테스트 진행
+      - 1초에 10 threads 증가
+      - 1~3단계 도달 시: 10초 부하 유지, 4단계: 10초 부하 유지
+      - 최종 단계(4단계) 도달 후에는 점진적으로 부하 제거(1초에 2 threads 종료)
+      - 테스트 그래프
+        
+        <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/2cb9f8c0-70eb-4fcc-af0c-ecade99193eb">   
+
             
   - 결과
+    - 전체 통계
+      - 57350개의 표본 모두 성공
+      - 전체 통계표
 
-    <img width="1000" src="https://github.com/team-11-challenge/back-end/assets/95194606/48e9d567-074f-48a5-a3d2-7be7e55ab5cd">
+    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/f5c84acb-5af6-4202-befa-25b3bc231d77">
     
-    
-    <img width="1000" src="https://github.com/team-11-challenge/back-end/assets/95194606/1e0e61c8-6d44-4b1f-a897-abf653dc6807">
+    - 시간별 응답시간 통계
+      - 최대 응답시간이 27.5ms 미만으로 1초 이내로 형성되었음
+      - 시간별 응답시간 그래프
 
-    - TPS: 1763.20
-    - 오류: 0.00%
-    - 평균 응답시간: 504.37 ms
-    - 굳이 성능 개선이 필요하지는 않다고 느껴짐
+    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/6f5d00cd-7d9b-4cd0-8ff9-64395ec083a9">
+
+    - TPS(Transactions Per Second) 통계
+      - TPS가 감소하는 경향을 보임
+
+    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/42343758-40a6-4ee5-b2fd-3a54bce12394">
+ 
+ - 종합 평가
+    - 큰 트래픽이 몰리지 않을 것이라고 예상하고 응답시간과 TPS가 안정적이므로 개선 필요성이 보이지 않음
