@@ -145,7 +145,7 @@
       - 최대 응답시간이 27.5ms 미만으로 1초 이내로 형성되었음
       - 시간별 응답시간 그래프
 
-      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/6f5d00cd-7d9b-4cd0-8ff9-64395ec083a9">
+      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/a9118616-8c4e-4875-9dfc-965cf014bd37">
 
     - TPS(Transactions Per Second) 통계
       - TPS가 감소하는 경향을 보임
