@@ -34,6 +34,7 @@
 </details>
 
 ## 🎯 Trouble Shooting
+- [동시성 문제 해결](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ## 📔 Tech
 - [Logging의 최적화](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
