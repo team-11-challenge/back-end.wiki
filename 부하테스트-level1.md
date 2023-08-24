@@ -139,18 +139,18 @@
       - 57350개의 표본 모두 성공
       - 전체 통계표
 
-    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/f5c84acb-5af6-4202-befa-25b3bc231d77">
+      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/f5c84acb-5af6-4202-befa-25b3bc231d77">
     
     - 시간별 응답시간 통계
       - 최대 응답시간이 27.5ms 미만으로 1초 이내로 형성되었음
       - 시간별 응답시간 그래프
 
-    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/6f5d00cd-7d9b-4cd0-8ff9-64395ec083a9">
+      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/6f5d00cd-7d9b-4cd0-8ff9-64395ec083a9">
 
     - TPS(Transactions Per Second) 통계
       - TPS가 감소하는 경향을 보임
 
-    <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/42343758-40a6-4ee5-b2fd-3a54bce12394">
+      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/42343758-40a6-4ee5-b2fd-3a54bce12394">
  
  - 종합 평가
     - 큰 트래픽이 몰리지 않을 것이라고 예상하고 응답시간과 TPS가 안정적이므로 개선 필요성이 보이지 않음
