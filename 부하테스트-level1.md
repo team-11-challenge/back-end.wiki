@@ -150,7 +150,7 @@
     - TPS(Transactions Per Second) 통계
       - TPS가 감소하는 경향을 보임
 
-      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/95194606/42343758-40a6-4ee5-b2fd-3a54bce12394">
- 
+      <img width="900" src="https://github.com/team-11-challenge/back-end/assets/130289388/5506c13c-26a9-4ce5-b718-3a8874f975a9">
+
  - 종합 평가
     - 큰 트래픽이 몰리지 않을 것이라고 예상하고 응답시간과 TPS가 안정적이므로 개선 필요성이 보이지 않음
