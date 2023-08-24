@@ -46,7 +46,7 @@
 <ul>
 
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-level1#level1-local-test"> 부하테스트 level1: Local 테스트</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-level1#level1-local-test"> 부하테스트 level2: 동시성 제어 후 Server 테스트</li>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8-level1#level1-local-test"> 부하테스트 level2: Server 테스트</li>
 </ul>
 </div>
 </details>
