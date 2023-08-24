@@ -37,6 +37,7 @@
 
 ## 📔 Tech
 - [Logging의 최적화](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [QueryDSL을 사용한 쿼리 최적화](https://github.com/team-11-challenge/back-end/wiki/QueryDSL%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ## :pencil: Test
 
