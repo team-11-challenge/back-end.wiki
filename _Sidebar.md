@@ -20,6 +20,7 @@
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.14.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.14.회의록(스크럼)</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.19.%EC%A4%91%EA%B0%84-%EB%A9%98%ED%86%A0%EB%A7%81"> 2023.08.19.중간 멘토링</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.21.%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.21.회의록(스크럼)</li>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.24.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.21.회의록(스크럼)</li>
 
 
 </ul>
