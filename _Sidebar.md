@@ -27,7 +27,7 @@
 </div>
 </details>
 <details>
-<summary>🗨️ Discussion</summary>
+<summary>🗨️ Mentoring</summary>
 <div markdown="1">       
 
 
