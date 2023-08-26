@@ -44,7 +44,7 @@
 ## :pencil: Test
 
 <details>
-<summary>성능테스트</summary>
+<summary>API 성능테스트</summary>
 <div markdown="1">
 <ul>
 
