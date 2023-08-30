@@ -8,9 +8,6 @@
   - 스파이크 테스트
     - 스레드 수: 4000
     - 반복: 5
-      → OS 상에서 최대 스레드 생성 수가 정해져 있으므로 스레드수를 줄이고 반복시켜줌
-      → 로드밸런싱이 필요한 이유
-            
   - 결과
 
     <img width="1000" src="https://github.com/team-11-challenge/back-end/assets/130289388/c12ca789-f019-427b-ae33-d940cd180da2">
