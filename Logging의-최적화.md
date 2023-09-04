@@ -9,6 +9,9 @@
     - 최종 1GB까지 저장
     - 10MB마다 파일을 나눠서 저장
     - 저장 기간: 7일
+  - 분산 서버 사용 시 Amazon Opensearch를 사용하여 중앙집중형 로깅 시스템 구축
+    - logstash-logback encoder 라이브러리를 이용
+    - kibana를 통해 조회 및 분석
 
 ### logback-spring.xml (dev)
 
