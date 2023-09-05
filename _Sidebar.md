@@ -77,4 +77,5 @@
 ## 🤙🏻 Ground Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
+- [Commit Message Convention](https://github.com/team-11-challenge/back-end/wiki/Commit-Message-Convention)
 - [Code Convention](https://github.com/team-11-challenge/back-end/wiki/Code-Convention) 
