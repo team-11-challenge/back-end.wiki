@@ -8,7 +8,7 @@
 
 ## 👩🏻‍💻 Agile Process
 <details>
-<summary>📑 Meeting Log</summary>
+<summary>📑 Daily Scrum</summary>
 <div markdown="1">
 <ul>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.07.29.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.07.29.회의록</li>
@@ -18,7 +18,7 @@
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.10.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.10.회의록(스크럼)</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.14.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.14.회의록(스크럼)</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.21.%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.21.회의록(스크럼)</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.24.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.24.회의록(스크럼)</li>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.24.-%ED%9A%8C%EC%9D%98%EB%A1%9D(%EC%8A%A4%ED%81%AC%EB%9F%BC)"> 2023.08.24.회의록(스크럼</li>
 
 
 </ul>
