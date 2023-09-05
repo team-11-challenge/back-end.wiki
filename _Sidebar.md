@@ -1,7 +1,7 @@
 # 🏠[Home](https://github.com/team-11-challenge/back-end/wiki)
 
 ## 👀 About
-- [Planning](https://github.com/team-11-challenge/back-end/wiki/Planning)
+- [아이디어 선정 & 유저플로우](https://github.com/team-11-challenge/back-end/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%84%A0%EC%A0%95-&-%EC%9C%A0%EC%A0%80%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B6%84%EC%84%9D)
 - [ERD](https://github.com/team-11-challenge/back-end/wiki/ERD)
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
 - [Wireframe](https://github.com/team-11-challenge/back-end/wiki/Wireframe)
