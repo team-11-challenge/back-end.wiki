@@ -46,22 +46,7 @@
 - [QueryDSL을 사용한 쿼리 최적화](https://github.com/team-11-challenge/back-end/wiki/QueryDSL%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ## :pencil: Test
-
-<details>
-<summary>API 성능테스트</summary>
-<div markdown="1">
-<ul>
-
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level1:-Local-%ED%85%8C%EC%8A%A4%ED%8A%B8"> 성능테스트 level1: Local 테스트</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level2:-Server-%ED%85%8C%EC%8A%A4%ED%8A%B8"> 성능테스트 level2: Server 테스트</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level3:-Query-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8"> 성능테스트 level3: Query 성능 테스트</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level4:-%EB%B9%84%EA%B4%80%EC%A0%81%EB%9D%BD,-Spin-Lock,-Redisson-Lock-%EB%B9%84%EA%B5%90"> 성능테스트 level4: 비관적락, Spin Lock, Redisson Lock 비교</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level5:-%EC%84%9C%EB%B2%84-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-Cache-%EC%A0%81%EC%9A%A9"> 성능테스트 level5: 서버 성능 테스트 - Cache 적용</li>
-<li> <a href="https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-level6:-%EC%B5%9C%EC%A2%85-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%E2%80%90-Scale-Out"> 성능테스트 level6: 최종 성능 테스트 - Scale Out</li>
-
-</ul>
-</div>
-</details>
+- [성능 테스트](https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 🕵🏻‍♀️ Search
 - [공통 API Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
