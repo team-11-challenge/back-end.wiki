@@ -8,7 +8,7 @@
 
 ## 👩🏻‍💻 Agile Process
 <details>
-<summary>📑 Daily Scrum Meeting</summary>
+<summary>📑 Scrum Meeting</summary>
 <div markdown="1">
 <ul>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.07.29.-%ED%9A%8C%EC%9D%98%EB%A1%9D"> 2023.07.29.회의록</li>
