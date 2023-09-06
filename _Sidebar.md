@@ -42,17 +42,6 @@
 ## :pencil: Test
 - [성능 테스트](https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
-## 🕵🏻‍♀️ Search
-- [공통 API Response DTO 사용 이유](https://github.com/team-11-challenge/back-end/wiki/%EA%B3%B5%ED%86%B5-Api-Response-DTO-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
-- [대규모 트래픽 처리방법](https://github.com/team-11-challenge/back-end/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%ED%8A%B8%EB%9E%98%ED%94%BD-%EC%B2%98%EB%A6%AC-%EB%B0%A9%EB%B2%95)
-- [동시성 제어](https://github.com/team-11-challenge/back-end/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4)
-- [모니터링](https://github.com/team-11-challenge/back-end/wiki/%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
-- [로깅](https://github.com/team-11-challenge/back-end/wiki/%EB%A1%9C%EA%B9%85)
-- [JMeter](https://github.com/team-11-challenge/back-end/wiki/%EC%9A%B0%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-JMeter%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
-- [Apache Kafka](https://github.com/team-11-challenge/back-end/wiki/Apache-Kafka)
-- [Qureydsl](https://github.com/team-11-challenge/back-end/wiki/querydsl)
-
-
 ## 🤙🏻 Ground Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
