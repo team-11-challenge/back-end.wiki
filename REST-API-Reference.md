@@ -9,7 +9,7 @@ POST `/api/auth/login` | [로그인](https://github.com/team-11-challenge/back-
 
 Members | Descriptions
 -- | --
-GET `/api/courses?collegeId=1&sortNm=1&year=2023&semester=2` | 강의조회
+GET `/api/courses?collegeId=1&sortNm=1&year=2023&semester=2` | [강의조회](https://github.com/team-11-challenge/back-end/wiki/%EA%B0%95%EC%9D%98%EC%A1%B0%ED%9A%8C)
 
 ## basket
 
