@@ -25,7 +25,7 @@ Members | Descriptions
 -- | --
 POST `/api/registration/{courseId}` | [수강신청](https://github.com/team-11-challenge/back-end/wiki/%EC%88%98%EA%B0%95-%EC%8B%A0%EC%B2%AD)
 DELETE `/api/registration/{registrationId}` | [수강신청 취소](https://github.com/team-11-challenge/back-end/wiki/%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
-GET `/api/registration` | 수강신청 목록 조회
+GET `/api/registration` | [수강신청 목록 조회](https://github.com/team-11-challenge/back-end/wiki/%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 ## students
 
