@@ -38,4 +38,4 @@ GET `/api/students/info` | [학생정보 조회](https://github.com/team-11-chal
 
 Members | Descriptions
 -- | --
-GET `/api/period` | 기간 조회
+GET `/api/period` | [기간 조회](https://github.com/team-11-challenge/back-end/wiki/%EA%B8%B0%EA%B0%84-%EC%A1%B0%ED%9A%8C)
