@@ -31,7 +31,7 @@ GET `/api/registration` | [수강신청 목록 조회](https://github.com/team-1
 
 Members | Descriptions
 -- | --
-GET `/api/students/timetable` | 시간표 조회
+GET `/api/students/timetable` | [시간표 조회](https://github.com/team-11-challenge/back-end/wiki/%EC%8B%9C%EA%B0%84%ED%91%9C-%EC%A1%B0%ED%9A%8C)
 GET `/api/students/info` | 학생정보 조회
 
 ## period
