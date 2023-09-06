@@ -1,0 +1,41 @@
+# API
+## auth
+
+Members | Descriptions
+-- | --
+POST `/api/auth/login` | 로그인
+
+## courses
+
+Members | Descriptions
+-- | --
+GET `/api/courses?collegeId=1&sortNm=1&year=2023&semester=2` | 강의조회
+
+## basket
+
+Members | Descriptions
+-- | --
+POST `/api/basket/{courseId}` | 장바구니 신청(예비 수강 신청)
+DELETE `/api/basket/{courseId}` | 장바구니 취소(예비 수강신청 취소)
+GET `/api/basket/{courseId}` | 장바구니 목록 조회
+
+## registration
+
+Members | Descriptions
+-- | --
+POST `/api/registration/{courseId}` | 수강 신청
+DELETE `/api/registration/{registrationId}` | 수강신청 취소
+GET `/api/registration` | 수강신청 목록 조회
+
+## students
+
+Members | Descriptions
+-- | --
+GET `/api/students/timetable` | 시간표 조회
+GET `/api/students/info` | 학생정보 조회
+
+## period
+
+Members | Descriptions
+-- | --
+GET `/api/period` | 기간 조회
