@@ -38,10 +38,6 @@
 ## 🎯 Trouble Shooting
 - [동시성 문제 해결](https://github.com/team-11-challenge/back-end/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
-## 📔 Tech
-- [Logging의 최적화](https://github.com/team-11-challenge/back-end/wiki/Logging%EC%9D%98-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [QueryDSL을 사용한 쿼리 최적화](https://github.com/team-11-challenge/back-end/wiki/QueryDSL%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
-
 ## :pencil: Test
 - [성능 테스트](https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
