@@ -5,6 +5,7 @@
 - [ERD](https://github.com/team-11-challenge/back-end/wiki/ERD)
 - [API](https://github.com/team-11-challenge/back-end/wiki/API)
 - [Wireframe](https://github.com/team-11-challenge/back-end/wiki/Wireframe)
+- [시스템 아키텍처 & 기술적 의사결정](https://github.com/team-11-challenge/back-end/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EB%B0%8F-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)
 
 ## 👩🏻‍💻 Agile Process
 <details>
