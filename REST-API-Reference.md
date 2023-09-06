@@ -23,7 +23,7 @@ GET `/api/basket` | [장바구니 목록 조회](https://github.com/team-11-chal
 
 Members | Descriptions
 -- | --
-POST `/api/registration/{courseId}` | 수강 신청
+POST `/api/registration/{courseId}` | [수강 신청](https://github.com/team-11-challenge/back-end/wiki/%EC%88%98%EA%B0%95-%EC%8B%A0%EC%B2%AD)
 DELETE `/api/registration/{registrationId}` | 수강신청 취소
 GET `/api/registration` | 수강신청 목록 조회
 
