@@ -3,7 +3,7 @@
 
 Members | Descriptions
 -- | --
-POST `/api/auth/login` | 로그인
+POST `/api/auth/login` | [로그인](https://github.com/team-11-challenge/back-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 ## courses
 
