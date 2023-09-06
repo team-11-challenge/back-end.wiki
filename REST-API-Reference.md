@@ -17,7 +17,7 @@ Members | Descriptions
 -- | --
 POST `/api/basket/{courseId}` | [장바구니 신청(예비 수강 신청)](https://github.com/team-11-challenge/back-end/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%8B%A0%EC%B2%AD(%EC%98%88%EB%B9%84-%EC%88%98%EA%B0%95-%EC%8B%A0%EC%B2%AD))
 DELETE `/api/basket/{courseId}` | [장바구니 취소(예비 수강신청 취소)](https://github.com/team-11-challenge/back-end/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%B7%A8%EC%86%8C(%EC%98%88%EB%B9%84-%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C))
-GET `/api/basket/{courseId}` | [장바구니 목록 조회](https://github.com/team-11-challenge/back-end/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+GET `/api/basket` | [장바구니 목록 조회](https://github.com/team-11-challenge/back-end/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 ## registration
 
