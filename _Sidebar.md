@@ -32,6 +32,7 @@
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.12.%EB%A9%98%ED%86%A0%EB%A7%81"> 2023.08.12.멘토링</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.19.%EC%A4%91%EA%B0%84-%EB%A9%98%ED%86%A0%EB%A7%81"> 2023.08.19.중간 멘토링</li>
 <li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.08.27.%EB%A9%98%ED%86%A0%EB%A7%81"> 2023.08.27.멘토링</li>
+<li> <a href="https://github.com/team-11-challenge/back-end/wiki/2023.09.09.-%EC%B5%9C%EC%A2%85-%EB%A9%98%ED%86%A0%EB%A7%81"> 2023.09.09. 최종멘토링</li>
 </ul>  
 </div>
 </details>
