@@ -47,6 +47,9 @@
 - [성능 테스트](https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 📈 성능 개선
+- [강의 조회 쿼리 최적화](https://github.com/team-11-challenge/back-end/wiki/%EA%B0%95%EC%9D%98-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [남은 수강 신청 인원 캐시 전략](https://github.com/team-11-challenge/back-end/wiki/%EB%82%A8%EC%9D%80-%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%EC%9D%B8%EC%9B%90-%EC%BA%90%EC%8B%9C-%EC%A0%84%EB%9E%B5)
+
 
 ## 🤙🏻 Ground Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
