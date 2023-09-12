@@ -45,6 +45,8 @@
 ## :pencil: Test
 - [성능 테스트](https://github.com/team-11-challenge/back-end/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
+## 📈 성능 개선
+
 ## 🤙🏻 Ground Rule
 - [Team Rule](https://github.com/team-11-challenge/back-end/wiki/Team-Rule)
 - [Github Rule](https://github.com/team-11-challenge/back-end/wiki/Github-Rule:-GitFlow)
